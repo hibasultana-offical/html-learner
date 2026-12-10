@@ -1,11 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Hiba's HTML Learner</title>
+    <title>Hiba's Web Development Portfolio</title>
 
     <style>
         body {
@@ -42,7 +42,7 @@
 
         .hero {
             text-align: center;
-            padding: 60px 20px;
+            padding: 55px 20px;
         }
 
         .hero h1 {
@@ -51,7 +51,7 @@
         }
 
         .hero p {
-            font-size: 18px;
+            font-size: 17px;
             line-height: 1.7;
             color: #555574;
         }
@@ -63,6 +63,14 @@
         .projects h2 {
             text-align: center;
             font-size: 30px;
+            color: #6240c8;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #77718c;
+            margin-bottom: 30px;
         }
 
         .project-container {
@@ -87,8 +95,9 @@
         }
 
         .card p {
-            line-height: 1.5;
+            line-height: 1.6;
             color: #555574;
+            min-height: 65px;
         }
 
         .card a {
@@ -107,93 +116,223 @@
         .message {
             background-color: #eee8ff;
             margin: 0 8% 35px;
-            padding: 20px;
+            padding: 22px;
             border-radius: 12px;
             text-align: center;
+        }
+
+        .message h3 {
+            color: #6841c8;
         }
 
         footer {
             background-color: #eee8ff;
             text-align: center;
-            padding: 20px;
+            padding: 22px;
             color: #555574;
+        }
+
+        footer h3 {
+            color: #6841c8;
         }
     </style>
 </head>
 
 <body>
 
+    <!-- Header Section -->
+
     <header>
-        <h2> &lt;/&gt; Hiba's HTML Learner</h2>
+
+        <h2>&lt;/&gt; Hiba's Web Development</h2>
 
         <nav>
             <a href="index.html">Home</a>
-            <a href="exp1.html">Experiment 1</a>
-            <a href="exp3.html">Experiment 3</a>
-            <a href="news.html">College News</a>
+            <a href="#projects">My Projects</a>
+            <a href="registration.html">Registration</a>
+            <a href="hotelbook.html">Hotel Booking</a>
             <a href="viva.html">Viva Questions</a>
         </nav>
+
     </header>
 
+
+    <!-- Welcome Section -->
+
     <section class="hero">
-        <h1>Welcome to My Website! ✨</h1>
+
+        <h1>Welcome to Hiba's Website! ✨</h1>
 
         <p>
-            A simple collection of my HTML practice projects.
+            Welcome to my Web Development Learning Journey.
         </p>
 
         <p>
-            Here you can explore the web pages I have built
-            while learning HTML. I'll keep adding more projects
-            as I learn and grow!
+            This website is a collection of my HTML and CSS projects,
+            experiments and practical work.
+            <br>
+            Explore my projects and see what I have created
+            while learning Web Development!
         </p>
+
     </section>
 
+
+    <!-- Projects Section -->
+
     <section class="projects" id="projects">
-        <h2>My HTML Projects</h2>
+
+        <h2>My Web Development Projects</h2>
+
+        <p class="subtitle">
+            Explore my practical work and learning experiments.
+        </p>
 
         <div class="project-container">
 
+
+            <!-- Experiment 1 -->
+
             <div class="card">
+
                 <h3>Experiment 1</h3>
-                <p>A page to practise basic HTML tags and structure.</p>
-                <a href="exp1.html">View Page →</a>
+
+                <p>
+                    Practising basic HTML tags,
+                    headings, paragraphs and page structure.
+                </p>
+
+                <a href="exp1.html">View Project →</a>
+
             </div>
 
+
+            <!-- Experiment 3 -->
+
             <div class="card">
+
                 <h3>Experiment 3</h3>
-                <p>Another HTML practice page with more elements.</p>
-                <a href="exp3.html">View Page →</a>
+
+                <p>
+                    Exploring HTML elements,
+                    tables, lists and other web components.
+                </p>
+
+                <a href="exp3.html">View Project →</a>
+
             </div>
 
+
+            <!-- College News -->
+
             <div class="card">
+
                 <h3>College News</h3>
-                <p>A news-style page with college updates and information.</p>
-                <a href="news.html">View Page →</a>
+
+                <p>
+                    A news-style webpage displaying
+                    college updates and important information.
+                </p>
+
+                <a href="news.html">View Project →</a>
+
             </div>
+
+
+            <!-- Viva Questions -->
 
             <div class="card">
+
                 <h3>Viva Questions</h3>
-                <p>A page to practise and revise viva questions.</p>
-                <a href="viva.html">View Page →</a>
+
+                <p>
+                    A collection of Web Development
+                    viva questions for practice and revision.
+                </p>
+
+                <a href="viva.html">View Project →</a>
+
             </div>
 
-            <!-- Add new project cards below this line -->
+
+            <!-- Student Registration -->
+
+            <div class="card">
+
+                <h3>Student Registration</h3>
+
+                <p>
+                    A student registration form with
+                    personal details, gender, course and address.
+                </p>
+
+                <a href="registration.html">View Project →</a>
+
+            </div>
+
+
+            <!-- Hotel Booking -->
+
+            <div class="card">
+
+                <h3>Hotel Booking</h3>
+
+                <p>
+                    A hotel booking form to collect
+                    guest details, room preferences and booking information.
+                </p>
+
+                <a href="hotelbook.html">View Project →</a>
+
+            </div>
+
 
         </div>
+
     </section>
+
+
+    <!-- Motivation Section -->
 
     <section class="message">
+
         <h3>💜 Keep Learning, Keep Building!</h3>
-        <p>Small steps every day lead to big results.</p>
-        <p>— Hiba</p>
+
+        <p>
+            Every project is a new opportunity to learn something.
+        </p>
+
+        <p>
+            Small steps every day lead to big results.
+        </p>
+
     </section>
 
+
+    <!-- Footer Section -->
+
     <footer>
-        <p>© 2026 Hiba's HTML Learner</p>
-        <p>Made with ♥ and a lot of curiosity</p>
-        <p>HTML | CSS | Always Learning</p>
+
+        <h3>Hiba | Web Development Work</h3>
+
+        <p>
+            Designed and Developed by Hiba
+        </p>
+
+        <p>
+            All Practical Experiments & Projects
+        </p>
+
+        <p>
+            HTML | CSS | Web Development
+        </p>
+
+        <p>
+            © 2026 Hiba's Web Development Portfolio
+        </p>
+
     </footer>
 
 </body>
+
 </html>
