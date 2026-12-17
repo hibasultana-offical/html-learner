@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <style>
+        .full_content{
+            border:black,2px,solid;   
+        }
+        .details{
+            margin-top: 16vh;
+            padding:8px ;
+            background: silver;
+            height: fit-content;
+            border: 7px solid black;
+        }
+        .heading{
+            color: bisque;
+            background-color:rgb(17, 17, 56);
+            text-align: center;
+        }
+        .dress{
+            color: silver;
+            background-color: rgb(17, 17, 56);
+            width: fit-content;
+            border-radius: 8px;
+        }
+        .side{
+            display: flex;
+            gap: 270px;
+        }
+        .dress_details{
+            border:2px black solid;
+        }
+        button{
+            color: silver;
+            background-color: rgb(17, 17, 56);
+            width: 270px;
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="full_content">
+        <div class="heading"><h1>ShopEasy</h1></div>
+        <div class="side">
+            <img src="/image.jpg" alt="wait" style="height: 100vh; width: 35vw; margin-left: 100px; border: solid 4px rgb(44, 8, 8); ">
+            <div class="details">
+                <div class="dress"><h1>Vero Moda</h1></div>
+                <h2>Pure Cotton Midi Dress</h2>
+                <h2>$70 <del>$100</del></h2>
+                <form action="">
+                    SIZE:- 
+                    <input type="radio" name="size">S
+                    <input type="radio" name="size">M
+                    <input type="radio" name="size">L 
+                    <input type="radio" name="size">XL
+                    <input type="radio" name="size">XXL
+                </form>
+                <br>
+                <button>Add to Cart</button>
+                <br><br>
+                <div class="dress_details">
+                    <p><b>Sustainable:-</b> Regular <br>
+                        <b>Fabrics:-</b> Polyester <br>
+                        <b>Product Details</b>
+                        <ul>
+                            <li>Purple Solid Sheath dresses</li>
+                            <li>Boat Neck</li>
+                            <li>Sleeveless, No sleeves</li>
+                            <li>Gathered or Pleated details</li>
+                            <li>Midi</li>
+                            <li>Zip closure</li>
+                        </ul>
+                        <b>Size & Fit</b>The model (height 5'8) is wearing a size S <br>
+                        <b>Material & Care</b>100% Polyester, Machine Wash
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
